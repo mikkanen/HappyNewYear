@@ -58,7 +58,7 @@ Install the required development packages and build:
 ```bash
 sudo dnf install -y SFML-devel pulseaudio-libs-devel cmake gcc-c++
 
-git clone [https://github.com/mikkanen/HappyNewYear.git](https://github.com/mikkanen/HappyNewYear.git)
+git clone git clone https://github.com/mikkanen/HappyNewYear.git
 cd HappyNewYear
 
 cmake -B build -DCMAKE_BUILD_TYPE=Release
@@ -73,7 +73,7 @@ Install CMake, SFML 2, and BlackHole via Homebrew:
 ```bash
 brew install cmake sfml@2 blackhole-2ch
 
-git clone [https://github.com/mikkanen/HappyNewYear.git](https://github.com/mikkanen/HappyNewYear.git)
+git clone https://github.com/mikkanen/HappyNewYear.git]
 cd HappyNewYear
 
 cmake -B build -DCMAKE_PREFIX_PATH="$(brew --prefix sfml@2)" -DCMAKE_BUILD_TYPE=Release
@@ -96,9 +96,9 @@ Visual Studio 2022 / 2026 + SFML 2.6.2 (MSVC)
 
 2.  Configure and build in PowerShell:
 
-```PowerShell
+```bash
 
-git clone [https://github.com/mikkanen/HappyNewYear.git](https://github.com/mikkanen/HappyNewYear.git)
+git clone git clone https://github.com/mikkanen/HappyNewYear.git
 cd HappyNewYear
 
 cmake -B build -DSFML_DIR="C:/SFML-2.6.2/lib/cmake/SFML"
@@ -108,7 +108,7 @@ cmake --build build --config Release -j
 
 1.  Copy the .dll files from C:\SFML-2.6.2\bin\ into build\Release\ and run:
 
-```PowerShell
+```bash
 .\build\Release\HappyNewYear.exe
 
 ```
