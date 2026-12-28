@@ -6,13 +6,15 @@ When the music stops, the sky settles down and a golden glowing **"Happy New Yea
 
 Tested across **Linux (Fedora 45)**, **macOS**, and **Windows 11**.
 
-![Happy New Year 2027 – Fireworks](assets/screenshot1.png)
+![Happy New Year 2027 – Greeting](assets/screenshot1.png)
 
-![Happy New Year 2027 – Greeting](assets/screenshot2.png)
+![Happy New Year 2027 – Fireworks](assets/screenshot2.png)
 
 [![Happy New Year 2027 Fireworks Visualizer](assets/screenshot.png)](https://www.youtube.com/watch?v=YOUR_YOUTUBE_VIDEO_ID)
 
-> **Watch the 60 FPS Demo Video:** [Happy New Year 2027 – Audio-Reactive Fireworks (YouTube)](https://www.youtube.com/watch?v=YOUR_YOUTUBE_VIDEO_ID)
+> **Watch the 60 FPS Demo Videos:** 
+[Happy New Year 2027 – ABBA - Happy New Year](https://www.youtube.com/watch?v=VZAJvbBjd8M)
+[Happy New Year 2027 – U2 - 'New Year's Day'](https://www.youtube.com/watch?v=n7OlKe4WfYM)
 
 ---
 
