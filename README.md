@@ -10,7 +10,6 @@ Tested across **Linux (Fedora 45)**, **macOS**, and **Windows 11**.
 
 ![Happy New Year 2027 – Fireworks](assets/screenshot2.png)
 
-[![Happy New Year 2027 Fireworks Visualizer](assets/screenshot.png)](https://www.youtube.com/watch?v=YOUR_YOUTUBE_VIDEO_ID)
 
 > **Watch the 60 FPS Demo Videos:**
 > * [Happy New Year 2027 – ABBA - Happy New Year](https://www.youtube.com/watch?v=VZAJvbBjd8M)
@@ -65,3 +64,56 @@ cd HappyNewYear
 cmake -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build -j
 ./build/HappyNewYear
+```
+
+### 2. macOS
+
+Install CMake, SFML 2, and BlackHole via Homebrew:
+
+```bash
+brew install cmake sfml@2 blackhole-2ch
+
+git clone [https://github.com/mikkanen/HappyNewYear.git](https://github.com/mikkanen/HappyNewYear.git)
+cd HappyNewYear
+
+cmake -B build -DCMAKE_PREFIX_PATH="$(brew --prefix sfml@2)" -DCMAKE_BUILD_TYPE=Release
+cmake --build build -j
+./build/HappyNewYear
+```
+
+Audio Routing on macOS (BlackHole 2ch)
+1.  Open Audio MIDI Setup and create a Multi-Output Device combining your speakers/headphones and BlackHole 2ch (enable Drift Correction for BlackHole 2ch, 48,000 Hz).
+
+2.  In System Settings → Sound, set Output to Multi-Output Device and Input to BlackHole 2ch.
+
+3.  Grant microphone/audio input permission to your terminal when prompted.
+
+
+### 3. Windows 11
+
+Visual Studio 2022 / 2026 + SFML 2.6.2 (MSVC)
+1.  Download SFML 2.6.2 (Visual C++ 64-bit) from sfml-dev.org and extract it (e.g., to C:\SFML-2.6.2).
+
+2.  Configure and build in PowerShell:
+
+```PowerShell
+
+git clone [https://github.com/mikkanen/HappyNewYear.git](https://github.com/mikkanen/HappyNewYear.git)
+cd HappyNewYear
+
+cmake -B build -DSFML_DIR="C:/SFML-2.6.2/lib/cmake/SFML"
+cmake --build build --config Release -j
+
+```
+
+1.  Copy the .dll files from C:\SFML-2.6.2\bin\ into build\Release\ and run:
+
+```PowerShell
+.\build\Release\HappyNewYear.exe
+
+```
+
+### License
+This project is licensed under the MIT License – see the LICENSE file for details.
+
+Copyright (c) 2026 Markku Mikkanen
